@@ -1,9 +1,5 @@
 # Wonjun Woo
 
-**Computer Sciences Student @ University of Wisconsin–Madison**  
-**Cybersecurity & Information Security Enthusiast**  
-**B.S. in Computer Sciences · Expected December 2027 · GPA: 3.66 / 4.00**
-
 [English](#-english) · [한국어](#-한국어)
 
 ---
@@ -12,27 +8,10 @@
 
 ### About Me
 
-I am a Computer Sciences student at UW–Madison, pursuing a B.S. in Computer Sciences expected in December 2027. **My primary interests are cybersecurity and information security**, particularly application security, identity and access management (IAM), mobile security, privacy and data protection, and systems-level memory safety. I am interested in understanding how software can be designed, tested, and operated to protect users, systems, and data—not only how features are implemented.
-
-I explore these areas with Kotlin/Android, Flutter/Dart, and C/Linux. My projects have involved account and data deletion, authorization rules, audit logging, secure-storage testing, and memory-safety analysis. I also work with the UW–Madison Library Technology Group, supporting Windows and macOS endpoints and assisting with account, identity, and access workflows in a real user environment. This combination of software development and hands-on IT support is shaping my interest in practical, software-focused security.
-
 - **Education:** University of Wisconsin–Madison, B.S. in Computer Sciences (Expected December 2027)
 - **Cumulative GPA:** 3.66 / 4.00
 - **Primary Interests:** Cybersecurity · Information Security · Application Security · Identity & Access Management · Privacy & Data Protection · Systems Security
 - **Email:** [wwoo3@wisc.edu](mailto:wwoo3@wisc.edu)
-
-### Technical Skills
-
-| Area | Technologies |
-|---|---|
-| Programming Languages | C, C++, Java, Python, JavaScript, Kotlin, Dart, SQL, R, Bash |
-| Mobile & UI | Flutter, Jetpack Compose, Android SDK, JavaFX |
-| Data & Backend | Firebase, Cloud Firestore, Room Database, MySQL |
-| Systems & Low-Level Development | Linux, x86-64 Assembly, FUSE, QEMU, Valgrind |
-| Security & Privacy Topics (Project Experience) | Authentication and authorization, owner-scoped access control, account/data lifecycle, audit logging, secure-storage testing, memory-safety analysis |
-| Development & Operations Tools | Git, Docker, PowerShell, Active Directory |
-| Web | HTML, CSS |
-| Professional Development | CompTIA Security+ (in progress) · Cisco CCNA (in progress) |
 
 ### Selected Projects & Security-Relevant Work
 
@@ -180,27 +159,10 @@ My main direction is to build a strong foundation in cybersecurity and informati
 
 ### 소개
 
-위스콘신대학교 매디슨 캠퍼스에서 컴퓨터과학을 전공하고 있습니다. **현재 가장 큰 관심 분야는 사이버보안과 정보보안**이며, 특히 애플리케이션 보안, 계정·접근 관리(IAM), 모바일 보안, 개인정보 및 데이터 보호, 시스템 수준의 메모리 안전성에 관심이 있습니다. 단순히 기능을 구현하는 것을 넘어 소프트웨어와 시스템이 사용자·서비스·데이터를 어떻게 보호해야 하는지 이해하고, 이를 설계와 테스트에 반영하는 개발자를 지향합니다.
-
-Kotlin/Android, Flutter/Dart, C/Linux 기반의 학교 및 개인 프로젝트를 통해 계정·데이터 삭제, 접근 권한 규칙, 감사 로그, 보안 저장소 테스트, 메모리 안전성 분석 등을 다뤄 왔습니다. 또한 UW–Madison Library Technology Group에서 Windows·macOS 엔드포인트 지원과 계정·사용자 권한 관련 업무를 수행하며 실제 사용자 환경의 IT 운영 경험을 쌓고 있습니다. 이러한 소프트웨어 개발 및 IT 지원 경험을 바탕으로 실무와 연결되는 보안 역량을 넓혀 가고 있습니다.
-
 - **학력:** University of Wisconsin–Madison, B.S. Computer Sciences (2027년 12월 졸업 예정)
 - **누적 GPA:** 3.66 / 4.00
 - **주요 관심 분야:** 사이버보안 · 정보보안 · 애플리케이션 보안 · 계정 및 접근 관리 · 개인정보 및 데이터 보호 · 시스템 보안
 - **이메일:** [wwoo3@wisc.edu](mailto:wwoo3@wisc.edu)
-
-### 기술 스택
-
-| 분야 | 기술 |
-|---|---|
-| 프로그래밍 언어 | C, C++, Java, Python, JavaScript, Kotlin, Dart, SQL, R, Bash |
-| 모바일 및 UI | Flutter, Jetpack Compose, Android SDK, JavaFX |
-| 데이터 및 백엔드 | Firebase, Cloud Firestore, Room Database, MySQL |
-| 시스템 및 저수준 개발 | Linux, x86-64 Assembly, FUSE, QEMU, Valgrind |
-| 보안 및 개인정보 보호 (프로젝트 경험) | 인증·인가, 사용자별 접근 제어, 계정·데이터 수명주기, 감사 로그, 보안 저장소 테스트, 메모리 안전성 분석 |
-| 개발 및 운영 도구 | Git, Docker, PowerShell, Active Directory |
-| 웹 | HTML, CSS |
-| 전문성 개발 | CompTIA Security+ 준비 중 · Cisco CCNA 준비 중 |
 
 ### 주요 프로젝트 및 보안 관련 경험
 
